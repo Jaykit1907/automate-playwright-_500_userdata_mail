@@ -1,0 +1,53 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+
+}
+
+body {
+    background-color: rgb(181, 245, 181);
+}
+
+form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: gray;
+    padding: 50px;
+    color: white;
+    border-radius: 10px;
+}
+
+.form_container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+}
+
+label {
+    color: white;
+}
+
+button {
+    margin: 10px;
+    background-color: blue;
+    color: white;
+    height: 30px;
+    border-radius: 5px;
+    width: 70px;
+    cursor: pointer;
+
+}
+
+button:hover {
+    box-shadow: 5px 5px 4px rgb(55, 52, 52);
+}
+
+input {
+    border-radius: 5px;
+    height: 20px;
+    padding: 15px;
+}
